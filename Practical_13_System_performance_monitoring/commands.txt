@@ -1,0 +1,5 @@
+Reference commands/procedures from the practical file. Run individually in an appropriate lab environment; review before execution.
+
+top -b -n 1 | head -n 18; ps -eo pid,comm,%cpu,%mem --sort=-%cpu | head; htop
+
+free -h; vmstat 1 3; iostat -xz 1 3

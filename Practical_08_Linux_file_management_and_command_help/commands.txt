@@ -1,0 +1,5 @@
+Reference commands/procedures from the practical file. Run individually in an appropriate lab environment; review before execution.
+
+printf "Linux\nGit\nLinux\n" > practice.txt; head -n 2 practice.txt; tail -n 2 practice.txt; grep -n Linux practice.txt; wc -l practice.txt
+
+chmod u+rw practice.txt; ls -l practice.txt; ln -s practice.txt practice-link; readlink practice-link; man chmod

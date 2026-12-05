@@ -1,0 +1,5 @@
+Reference commands/procedures from the practical file. Run individually in an appropriate lab environment; review before execution.
+
+git remote -v; git branch --show-current; git status
+
+git fetch origin; git log --oneline --all; git pull --ff-only origin main; git push -u origin main

@@ -1,0 +1,5 @@
+Reference commands/procedures from the practical file. Run individually in an appropriate lab environment; review before execution.
+
+gcc -Wall -Wextra -std=c11 hello.c -o hello; ./hello; echo $?
+
+stat hello.c; touch -a -t 202612011200 hello.c; touch -m -t 202612011201 hello.c; make; make -n run; make run

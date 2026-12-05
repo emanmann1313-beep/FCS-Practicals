@@ -1,0 +1,5 @@
+Reference commands/procedures from the practical file. Run individually in an appropriate lab environment; review before execution.
+
+IaaS: virtual server; PaaS: managed application runtime; SaaS: hosted email
+
+Public cloud; private cloud; hybrid cloud; community cloud

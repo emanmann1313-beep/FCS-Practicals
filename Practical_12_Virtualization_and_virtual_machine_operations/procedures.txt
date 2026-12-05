@@ -1,0 +1,5 @@
+Reference commands/procedures from the practical file. Run individually in an appropriate lab environment; review before execution.
+
+Create a VM, select Ubuntu ISO, allocate RAM and virtual disk, then boot the installer.
+
+uname -a; lscpu; free -h; lsblk; systemd-detect-virt
