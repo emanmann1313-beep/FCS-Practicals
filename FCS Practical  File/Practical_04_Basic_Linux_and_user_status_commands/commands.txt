@@ -1,5 +1,0 @@
-Reference commands/procedures from the practical file. Run individually in an appropriate lab environment; review before execution.
-
-who; whoami; id; uname -a; uptime; hostname; tty; date; cal; free -h
-
-help cd; man ls; history; sudo -l; su -; exit; clear

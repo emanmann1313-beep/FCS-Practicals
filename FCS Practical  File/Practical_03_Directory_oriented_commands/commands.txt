@@ -1,5 +1,0 @@
-Reference commands/procedures from the practical file. Run individually in an appropriate lab environment; review before execution.
-
-mkdir -p ~/FCS_Practical/tree/child; cd ~/FCS_Practical/tree; pwd; cd child; cd ..; cd -
-
-cd ~/FCS_Practical/tree; mkdir -p empty/sub; rmdir -p empty/sub; ls -la

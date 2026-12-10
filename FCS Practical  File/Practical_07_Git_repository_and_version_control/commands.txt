@@ -1,5 +1,0 @@
-Reference commands/procedures from the practical file. Run individually in an appropriate lab environment; review before execution.
-
-git status --short; git diff; git diff --staged; git log --oneline
-
-git ls-files; git show --stat HEAD; git branch

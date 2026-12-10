@@ -1,5 +1,0 @@
-Reference commands/procedures from the practical file. Run individually in an appropriate lab environment; review before execution.
-
-ps -o pid,ppid,stat,comm; ps -ef
-
-gcc -Wall process.c -o process; ./process; echo $?

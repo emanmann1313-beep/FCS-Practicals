@@ -1,5 +1,0 @@
-Reference commands/procedures from the practical file. Run individually in an appropriate lab environment; review before execution.
-
-free -m; vmstat 1 3; cat /proc/meminfo | head -n 8
-
-gcc -Wall memory.c -o memory; ./memory
